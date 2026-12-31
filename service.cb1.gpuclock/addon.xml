@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.cb1.gpuclock" name="CB1 GPU clock during playback" version="2.0.0" provider-name="Homelab">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Load- and Dolby Vision-aware AMD GPU/memory clock and SMU10 power profile during playback</summary>
+    <description lang="en_GB">Keeps AMD Vega/SMU10 clocks responsive during video playback: 700 MHz SCLK floor and top MCLK for Dolby Vision or heavy (&gt;=30% GPU busy, 30 s hold) video, 400 MHz SCLK floor and upper MCLK states for lighter video, SMU10 COMPUTE profile (30% ramp point) while playing, and full auto when paused, stopped, or Kodi exits.</description>
+    <platform>linux</platform>
+  </extension>
+</addon>
