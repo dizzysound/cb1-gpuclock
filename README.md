@@ -67,3 +67,7 @@ Disable or uninstall the add-on. The clocks return to `auto`.
 ## Other tuning
 
 [TUNING.md](TUNING.md) lists the other changes on the same box, with the config for each.
+
+## License
+
+[MIT](LICENSE)
