@@ -31,7 +31,7 @@ Same 6.5 minutes of the FEL film, one run each:
 
 An earlier viewing of about the same scenes at 1200 MHz lost 5 frames in 7 minutes, so results vary between runs.
 
-These runs used simpler, earlier versions of the service. With version 2.0.0 and the [other tuning](TUNING.md), two Profile 8 films lost 0 frames in 124 minutes and 1 frame in 104 minutes. **The FEL film has not been retested on version 2.0.0.**
+These runs used simpler, earlier versions of the service. With version 2.0.0 and the [other tuning](TUNING.md), two Profile 8 films lost 0 frames in 124 minutes and 1 frame in 104 minutes. A different Profile 7 FEL film lost 2 frames in 25.5 minutes of steady playback, at 74–84 °C in a 60-second sample. That count leaves out the start and the first 30 seconds after a pause. **The FEL film in the table has not been retested on version 2.0.0.**
 
 ## Before you install
 
